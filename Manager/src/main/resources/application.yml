@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: Fight-Stars-GameManager
+
+  profiles:
+    default: dev
+    include:
+      - secret

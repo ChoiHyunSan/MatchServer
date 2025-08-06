@@ -1,0 +1,6 @@
+spring:
+  config:
+    activate:
+      on-profile: dev
+    import:
+      - classpath:dev/application-dev-server.yml
